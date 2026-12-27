@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
 ![GUI](https://img.shields.io/badge/GUI-Tkinter-green)
 ![Dependencies](https://img.shields.io/badge/Dependencies-None%20(Built--in)-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 
 **Graph Analyzer & Path Finder** adalah program berbasis Python untuk membangun, memvisualisasikan, dan menganalisis struktur graf dari input **List Ketetanggaan (*Adjacency List*)**. Program ini dirancang untuk menghitung banyaknya jalur antar simpul (*simple paths*), menemukan jalur terpendek, mengonversi representasi graf ke matriks ketetanggaan, serta mendeteksi siklus.
 
