@@ -20,7 +20,6 @@ Proyek ini tersedia dalam dua versi—**GUI (Tkinter)** dengan visualisasi graf 
 6. [Panduan Penggunaan Lengkap](#panduan-penggunaan-lengkap)
 7. [Algoritma & Kompleksitas](#algoritma--kompleksitas)
 8. [Screenshot](#screenshot)
-9. [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -178,13 +177,7 @@ Saat pertama kali dibuka, aplikasi akan otomatis memuat graf contoh (`A` hingga 
 
 ---
 
-## Troubleshooting
 
-* **`ModuleNotFoundError: No module named 'tkinter'` (Pengguna Linux):**
-  Di beberapa distro Linux (seperti Ubuntu/Debian), Tkinter perlu diinstal secara terpisah melalui package manager:
-  ```bash
-  sudo apt-get update
-  sudo apt-get install python3-tk
   ```
 * **Perintah `python` tidak dikenali:**
   Pastikan saat menginstal Python di Windows Anda mencentang opsi **"Add Python to PATH"**, atau coba jalankan dengan perintah `py graph_analyzer_gui.py`.
