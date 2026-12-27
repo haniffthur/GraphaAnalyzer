@@ -174,8 +174,8 @@ Saat pertama kali dibuka, aplikasi akan otomatis memuat graf contoh (`A` hingga 
 
 ## Screenshot
 
-<!-- Hapus tanda komentar di bawah ini setelah Anda menambahkan gambar screenshot di folder assets/ -->
-<!-- ![Tampilan GUI Graph Analyzer](assets/screenshot.png) -->
+<img width="728" height="479" alt="Screenshot 2026-12-27 200833" src="https://github.com/user-attachments/assets/c270ea19-e365-4ca8-9170-309ce97c8db8" />
+
 
 ---
 
